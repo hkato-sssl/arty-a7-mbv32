@@ -55,7 +55,10 @@ cd arty-a7-mbv32/vivado
 vivado -source arty-a7-mbv32.tcl
 ```
 
-Executing the script will launch Vivado and create the Block Design. At this point, the generated Block Design is not ready for bitstream generation yet.
+Executing the script will launch Vivado and create the Block Design. 
+
+>[!CAUTION]
+>At this stage, the design is not ready for bitstream generation. You must complete the MIG Configuration described in the following section before generating the bitstream.
 
 ### MIG Configuration
 
